@@ -259,7 +259,7 @@
     "typescript": "3.8.3",
     "webpack": "4.39.2",
     "webpack-cli": "3.3.7",
-    "webpack-dev-server": "3.8.0"
+    "webpack-dev-server": "5.2.1"
   },
   "resolutions": {
     "@storybook/react/@storybook/core/node-fetch": "2.6.1"
