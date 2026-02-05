@@ -139,7 +139,7 @@
     "ringrtc": "https://github.com/signalapp/signal-ringrtc-node.git#5bab04da0b73ddac4e863df5a37fb74dac1435be",
     "sanitize-filename": "1.6.3",
     "sanitize.css": "11.0.0",
-    "semver": "5.4.1",
+    "semver": "5.7.2",
     "sharp": "0.23.0",
     "tar": "4.4.8",
     "testcheck": "1.0.0-rc.2",
